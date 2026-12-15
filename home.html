@@ -22,7 +22,7 @@
                         <img class="h-11" src="assets/Group.png" alt="">
                         <div class="stats pl-2">
 
-                            <div class="stat-value">9400</div>
+                            <div id="blance" class="stat-value">9400</div>
                             <div class="stat-desc">Available Blance</div>
 
                         </div>
@@ -41,10 +41,28 @@
 
                 </div>
 
+                <div class="divider"></div>
+
+                <div class="flex justify-center mx-12">
+
+                    <div class="card bg-base-100 w-full max-w-sm shadow-2xl">
+                        <div class="card-body">
+                            <fieldset class="fieldset">
+                                <label class="label">Amount</label>
+                                <input id="input-amount" type="text" class="input" placeholder="enter amount" />
+                                <label class="label">pin</label>
+                                <input id="input-pin" type="password" class="input" placeholder="enter pin" />
+                                <button id="add-money" class="btn btn-neutral mt-4">Add Money</button>
+                            </fieldset>
+                        </div>
+                    </div>
+
+                </div>
 
             </div>
         </div>
     </main>
+    <script src="js/home.js"></script>
 </body>
 
 </html>
